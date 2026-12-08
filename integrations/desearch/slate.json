@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/desearch",
+  "description": "Search the web and X, extract content from web pages, and generate cited answers with Desearch.",
+  "categories": ["apis-and-http-requests", "web-search"],
+  "skills": [
+    "search the web",
+    "find ranked web pages and relevant passages",
+    "answer questions with citations",
+    "extract web page content",
+    "search public posts on X"
+  ],
+  "logoUrl": "https://raw.githubusercontent.com/Desearch-ai/n8n-nodes-desearch/fdbe41a691de21fda6e619587152e60000becd7d/icons/desearch.svg"
+}

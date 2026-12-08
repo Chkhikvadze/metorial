@@ -3664,6 +3664,20 @@
         "typescript": "^5",
       },
     },
+    "integrations/desearch": {
+      "name": "@slates-integrations/desearch",
+      "version": "0.1.0",
+      "dependencies": {
+        "@types/node": "^20",
+        "slates": "1.0.0-rc.35",
+        "zod": "^4.2",
+      },
+      "devDependencies": {
+        "@slates/test": "1.0.0-rc.29",
+        "typescript": "^5",
+        "vitest": "^3.2.4",
+      },
+    },
     "integrations/desktime": {
       "name": "@slates-integrations/desktime",
       "version": "0.3.0",
@@ -16709,6 +16723,8 @@
     "@slates-integrations/demio": ["@slates-integrations/demio@workspace:integrations/demio"],
 
     "@slates-integrations/deployhq": ["@slates-integrations/deployhq@workspace:integrations/deployhq"],
+
+    "@slates-integrations/desearch": ["@slates-integrations/desearch@workspace:integrations/desearch"],
 
     "@slates-integrations/desktime": ["@slates-integrations/desktime@workspace:integrations/desktime"],
 
